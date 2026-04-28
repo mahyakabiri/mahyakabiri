@@ -38,7 +38,7 @@ React Server Components in production.
 ## Contact
 
 Email: mahya.kabiri21@gmail.com
-LinkedIn: linkedin.com/in/mahya-kabiri
+LinkedIn: https://linkedin.com/in/mahya-kabiri
 <!--
 **mahyakabiri/mahyakabiri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
