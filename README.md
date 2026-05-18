@@ -1,7 +1,7 @@
 # Mahya Kabiri
 
 Senior Frontend Engineer · React, Next.js, TypeScript
-Currently at Snapp (60M+ users). Open to senior roles in NL/DE.
+Currently at Snapp (60M+ users).
 
 ## What I do
 
